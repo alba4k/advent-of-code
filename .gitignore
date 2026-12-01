@@ -1,4 +1,5 @@
 .vscode
+.zed
 **/__pycache__
 **/a.out
 **/input

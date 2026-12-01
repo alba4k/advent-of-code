@@ -1,6 +1,6 @@
 #!/bin/fish
 
-# input should be in input.txt
+# input should be in input
 
 set number 50
 set count 0
