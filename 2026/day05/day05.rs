@@ -71,7 +71,7 @@ fn part2(buttons: &[&str]) -> i32 {
 }
 
 fn main() {
-    let text: String = std::fs::read_to_string("input").unwrap_or_default();
+    let text: String = std::fs::read_to_string("input").expect("failed to read input")();
     let input: Vec<&str> = text.trim().split(' ').map(|b| &b[1..b.len() - 1]).collect();
 
     println!("p1: {}", part1(&input));

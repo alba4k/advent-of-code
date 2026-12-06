@@ -44,7 +44,7 @@ fn part2(program: &str, pattern: &str) -> i32 {
 
 fn main() {
     let input: String = std::fs::read_to_string("input")
-        .unwrap_or_default()
+        .expect("failed to read input")
         .trim()
         .to_string();
 

@@ -48,7 +48,7 @@ fn part2(nums: &Vec<usize>) -> usize {
 
 fn main() {
     let input: Vec<usize> = std::fs::read_to_string("input")
-        .unwrap_or_default()
+        .expect("failed to read input")
         .lines()
         .map(|s| s.trim().parse::<usize>().unwrap())
         .collect();

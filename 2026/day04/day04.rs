@@ -35,7 +35,7 @@ fn part2(codes: &[&[u8]]) -> usize {
 }
 
 fn main() {
-    let text: String = std::fs::read_to_string("input").unwrap_or_default();
+    let text: String = std::fs::read_to_string("input").expect("failed to read input");
     let input: Vec<&[u8]> = text.lines().map(str::as_bytes).collect();
 
     println!("p1: {}", part1(&input));
